@@ -1,0 +1,12 @@
+# SO basura
+.DS_Store
+Thumbs.db
+
+# Jupyter/varios
+.ipynb_checkpoints/
+
+# Logs temporales
+*.log
+
+# Zips temporales
+*.zip
